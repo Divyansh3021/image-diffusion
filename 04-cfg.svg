@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="700" height="300" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <title>Classifier-free guidance</title>
+  <desc>CFG is vector extrapolation: start at the unconditional prediction and walk s steps along the prompt direction.</desc>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <text x="350" y="26" text-anchor="middle" font-size="15" font-weight="500" fill="#3d3d3a">CFG is vector extrapolation, not "pushing away"</text>
+  <text x="350" y="50" text-anchor="middle" font-size="13" font-family="ui-monospace, 'SF Mono', Menlo, monospace" fill="#5F5E5A">&#949;_final = &#949;_uncond + s &#183; (&#949;_cond - &#949;_uncond)</text>
+
+  <line x1="90" y1="150" x2="640" y2="150" stroke="#D3D1C7" stroke-width="1"/>
+
+  <line x1="90" y1="150" x2="255" y2="150" stroke="#1D9E75" stroke-width="2.5" marker-end="url(#ar)"/>
+  <line x1="270" y1="150" x2="625" y2="150" stroke="#D85A30" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ar)"/>
+
+  <circle cx="90" cy="150" r="6" fill="#888780"/>
+  <circle cx="270" cy="150" r="6" fill="#1D9E75"/>
+  <circle cx="630" cy="150" r="6" fill="#D85A30"/>
+
+  <text x="90" y="128" text-anchor="middle" font-size="12" font-weight="500" fill="#3d3d3a">&#949;_uncond</text>
+  <text x="90" y="182" text-anchor="middle" font-size="11" fill="#888780">generic guess</text>
+  <text x="90" y="198" text-anchor="middle" font-size="11" fill="#888780">s = 0</text>
+
+  <text x="270" y="128" text-anchor="middle" font-size="12" font-weight="500" fill="#0F6E56">&#949;_cond</text>
+  <text x="270" y="182" text-anchor="middle" font-size="11" fill="#888780">plain conditional</text>
+  <text x="270" y="198" text-anchor="middle" font-size="11" fill="#888780">s = 1</text>
+
+  <text x="630" y="128" text-anchor="middle" font-size="12" font-weight="500" fill="#993C1D">&#949;_final</text>
+  <text x="630" y="182" text-anchor="middle" font-size="11" fill="#888780">overshoot</text>
+  <text x="630" y="198" text-anchor="middle" font-size="11" fill="#888780">s = 7.5</text>
+
+  <text x="180" y="108" text-anchor="middle" font-size="11" fill="#1D9E75">the delta = "prompt-ness"</text>
+  <text x="450" y="108" text-anchor="middle" font-size="11" fill="#D85A30">keep walking the same direction</text>
+
+  <text x="350" y="246" text-anchor="middle" font-size="11" fill="#888780">Everything the two predictions agree on cancels out. What survives is the prompt's contribution.</text>
+  <text x="350" y="268" text-anchor="middle" font-size="11" fill="#888780">Push s too far and you leave the region where the model's predictions are still valid &#8212; hello, oversaturation.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 320" width="700" height="320" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <title>The forward diffusion process</title>
+  <desc>Stacked bars showing signal decaying and noise growing as the timestep increases.</desc>
+
+  <text x="350" y="28" text-anchor="middle" font-size="15" font-weight="500" fill="#3d3d3a">One formula replaces the loop</text>
+  <text x="350" y="52" text-anchor="middle" font-size="13" font-family="ui-monospace, 'SF Mono', Menlo, monospace" fill="#5F5E5A">x_t = &#8730;(&#945;&#772;_t) &#183; x&#8320;  +  &#8730;(1 - &#945;&#772;_t) &#183; &#949;</text>
+
+  <rect x="60" y="90" width="90" height="150" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.75"/>
+  <rect x="60" y="240" width="90" height="0" fill="#FAECE7"/>
+  <text x="105" y="170" text-anchor="middle" font-size="12" fill="#0F6E56">signal</text>
+  <text x="105" y="262" text-anchor="middle" font-size="12" font-weight="500" fill="#3d3d3a">t = 0</text>
+  <text x="105" y="280" text-anchor="middle" font-size="11" fill="#888780">clean image</text>
+
+  <rect x="185" y="90" width="90" height="105" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.75"/>
+  <rect x="185" y="195" width="90" height="45" fill="#FAECE7" stroke="#D85A30" stroke-width="0.75"/>
+  <text x="230" y="262" text-anchor="middle" font-size="12" font-weight="500" fill="#3d3d3a">t = 250</text>
+
+  <rect x="310" y="90" width="90" height="68" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.75"/>
+  <rect x="310" y="158" width="90" height="82" fill="#FAECE7" stroke="#D85A30" stroke-width="0.75"/>
+  <text x="355" y="262" text-anchor="middle" font-size="12" font-weight="500" fill="#3d3d3a">t = 500</text>
+
+  <rect x="435" y="90" width="90" height="32" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.75"/>
+  <rect x="435" y="122" width="90" height="118" fill="#FAECE7" stroke="#D85A30" stroke-width="0.75"/>
+  <text x="480" y="262" text-anchor="middle" font-size="12" font-weight="500" fill="#3d3d3a">t = 750</text>
+
+  <rect x="560" y="90" width="90" height="150" rx="4" fill="#FAECE7" stroke="#D85A30" stroke-width="0.75"/>
+  <text x="605" y="170" text-anchor="middle" font-size="12" fill="#993C1D">noise</text>
+  <text x="605" y="262" text-anchor="middle" font-size="12" font-weight="500" fill="#3d3d3a">t = 1000</text>
+  <text x="605" y="280" text-anchor="middle" font-size="11" fill="#888780">pure static</text>
+
+  <text x="350" y="308" text-anchor="middle" font-size="11" fill="#888780">You can jump straight to any t &#8212; and you know the exact &#949; you added, which is the training target.</text>
+</svg>

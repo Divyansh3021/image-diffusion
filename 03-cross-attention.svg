@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" width="700" height="340" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <title>Cross-attention</title>
+  <desc>Each image patch queries every text token, with attention weight shown as line thickness.</desc>
+
+  <text x="350" y="26" text-anchor="middle" font-size="15" font-weight="500" fill="#3d3d3a">Prompt adherence is the attention map</text>
+
+  <text x="118" y="58" text-anchor="middle" font-size="11" fill="#888780">image latent (Q)</text>
+  <text x="576" y="58" text-anchor="middle" font-size="11" fill="#888780">text tokens (K, V)</text>
+
+  <rect x="60" y="72" width="116" height="116" rx="6" fill="none" stroke="#B4B2A9" stroke-width="0.75"/>
+  <rect x="60" y="72" width="58" height="58" fill="#F1EFE8"/>
+  <rect x="118" y="72" width="58" height="58" fill="#F1EFE8"/>
+  <rect x="60" y="130" width="58" height="58" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1.5"/>
+  <rect x="118" y="130" width="58" height="58" fill="#F1EFE8"/>
+  <line x1="118" y1="72" x2="118" y2="188" stroke="#B4B2A9" stroke-width="0.5"/>
+  <line x1="60" y1="130" x2="176" y2="130" stroke="#B4B2A9" stroke-width="0.5"/>
+  <text x="89" y="164" text-anchor="middle" font-size="11" font-weight="500" fill="#3C3489">patch</text>
+
+  <text x="118" y="212" text-anchor="middle" font-size="11" fill="#888780">"what should I</text>
+  <text x="118" y="228" text-anchor="middle" font-size="11" fill="#888780">be looking at?"</text>
+
+  <line x1="176" y1="159" x2="470" y2="90" stroke="#7F77DD" stroke-width="1" opacity="0.25" stroke-linecap="round"/>
+  <line x1="176" y1="159" x2="470" y2="130" stroke="#7F77DD" stroke-width="4.5" opacity="1" stroke-linecap="round"/>
+  <line x1="176" y1="159" x2="470" y2="170" stroke="#7F77DD" stroke-width="3" opacity="0.75" stroke-linecap="round"/>
+  <line x1="176" y1="159" x2="470" y2="210" stroke="#7F77DD" stroke-width="1" opacity="0.25" stroke-linecap="round"/>
+  <line x1="176" y1="159" x2="470" y2="250" stroke="#7F77DD" stroke-width="1" opacity="0.2" stroke-linecap="round"/>
+
+  <rect x="470" y="72" width="170" height="36" rx="6" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="0.75"/>
+  <text x="555" y="95" text-anchor="middle" font-size="12" fill="#5F5E5A">a</text>
+
+  <rect x="470" y="112" width="170" height="36" rx="6" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1.5"/>
+  <text x="555" y="135" text-anchor="middle" font-size="12" font-weight="500" fill="#3C3489">blue</text>
+
+  <rect x="470" y="152" width="170" height="36" rx="6" fill="#EEEDFE" stroke="#7F77DD" stroke-width="1"/>
+  <text x="555" y="175" text-anchor="middle" font-size="12" font-weight="500" fill="#3C3489">sports car</text>
+
+  <rect x="470" y="192" width="170" height="36" rx="6" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="0.75"/>
+  <text x="555" y="215" text-anchor="middle" font-size="12" fill="#5F5E5A">on</text>
+
+  <rect x="470" y="232" width="170" height="36" rx="6" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="0.75"/>
+  <text x="555" y="255" text-anchor="middle" font-size="12" fill="#5F5E5A">a road</text>
+
+  <text x="350" y="300" text-anchor="middle" font-size="11" fill="#888780">Line thickness = softmax(QK&#7488;/&#8730;d). Each patch pulls in its own weighted mix of V.</text>
+  <text x="350" y="322" text-anchor="middle" font-size="11" fill="#888780">This patch is becoming car body, so it attends hard to "blue" and "sports car".</text>
+</svg>
